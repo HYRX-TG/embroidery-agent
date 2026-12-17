@@ -292,3 +292,14 @@ embroidery_agent/
 
 当前为开源知识库测试阶段：所有应答仅作行业参考，不包含门店专属权益、价格、工期承诺；
 不替代人工专业判断，敏感业务决策一律人工兜底。
+
+<!-- RELATED-PROJECTS-BLOCK -->
+
+---
+
+## 相关项目
+
+- **aiops-roadmap** — AIOps 智能告警研判闭环（另一套 LLM 落地实践）
+- **qwen3-medical-sft** — Qwen3 医疗微调（同为垂直领域模型实战）
+- **strata-inference-tuning** — 本地大模型推理性能调优实战
+- [个人主页与项目索引](https://github.com/HYRX-TG/HYRX-TG) · [技术博客](https://hyrx-tg.github.io/)
